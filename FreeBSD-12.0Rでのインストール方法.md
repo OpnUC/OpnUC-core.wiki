@@ -48,7 +48,7 @@ server {
 	}
 
 	location ~ /\.ht {
-			deny all;
+		deny all;
 	}
 }
 ```
