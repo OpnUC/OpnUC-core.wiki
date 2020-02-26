@@ -1,9 +1,9 @@
 # 前提環境
 
 * OS
-    * FreeBSD 12.0R
+    * FreeBSD 12.1R
 * PHP
-    * PHP 7.3
+    * PHP 7.4
 * Webサーバ
     * nginx
 * データベース
@@ -14,8 +14,8 @@
 ```
 # pkg install git-lite redis nginx \
  mysql57-server \
- php73-composer php73 php73-tokenizer php73-dom php73-xml php73-xmlwriter php73-session \
- php73-pdo_mysql
+ php74-composer php74 php74-tokenizer php74-dom php74-xml php74-xmlwriter php74-session \
+ php74-pdo_mysql
 ```
 
 # nginxの設定
