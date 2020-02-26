@@ -15,7 +15,7 @@
 # pkg install git-lite redis nginx \
  mysql57-server \
  php74-composer php74 php74-tokenizer php74-dom php74-xml php74-xmlwriter php74-session \
- php74-pdo_mysql
+ php74-pdo_mysql php74-fileinfo
 ```
 
 # nginxの設定
