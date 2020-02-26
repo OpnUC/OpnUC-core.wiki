@@ -8,4 +8,4 @@ OpnUCはLaravel 6をベースに開発されているため、基本的にはLar
 
 ## 導入方法
 
-- [FreeBSD 12.0R](FreeBSD 12.1Rでのインストール方法)
+- [[FreeBSD 12.1Rでのインストール方法]]
