@@ -56,6 +56,7 @@ server {
 # サービスの有効化
 
 ```
+# cp /usr/local/etc/php.ini-production /usr/local/etc/php.ini
 # sysrc php_fpm_enable="YES"
 # service php-fpm start
 # sysrc redis_enable="YES"
